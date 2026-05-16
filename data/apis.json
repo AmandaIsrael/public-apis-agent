@@ -1,0 +1,40 @@
+[
+  {
+    "id": "conta_azul",
+    "name": "Conta Azul",
+    "description": "API pública do Conta Azul. A API do Conta Azul é uma interface de programação de aplicativos que permite aos desenvolvedores acessar e integrar os dados e funcionalidades do sistema de gestão empresarial Conta Azul em suas próprias aplicações. Com a API do Conta Azul, os desenvolvedores podem criar integrações personalizadas, automatizar processos e acessar informações como clientes, produtos, vendas, finanças e muito mais.",
+    "doc_base_url": "https://developers.contaazul.com",
+    "topics": {
+      "introduction": "https://developers.contaazul.com/introduction",
+      "auth": "https://developers.contaazul.com/auth",
+      "endpoints": "https://developers.contaazul.com/aboutapis"
+    }
+  },
+  {
+    "id": "mercado_livre",
+    "name": "Mercado Livre",
+    "description": "API pública do Mercado Livre para integrar lojas, vendedores e produtos. Permite gerenciar anúncios, pedidos, mensagens e perguntas via endpoints REST autenticados por OAuth 2.0. A documentação cobre desde o cadastro da aplicação até o ciclo completo de venda no marketplace.",
+    "doc_base_url": "https://developers.mercadolivre.com.br",
+    "topics": {
+      "guia_produtos": "https://developers.mercadolivre.com.br/pt_br/guia-para-produtos"
+    }
+  },
+  {
+    "id": "tray",
+    "name": "Tray",
+    "description": "API pública da plataforma de e-commerce Tray. Cobre gestão de produtos, pedidos, clientes e categorias da loja, com autenticação por consumer key/secret e fluxo de autorização do lojista. Permite construir integrações entre lojas Tray e sistemas externos (ERPs, marketplaces, etc.).",
+    "doc_base_url": "https://developers.tray.com.br",
+    "topics": {
+      "como_integrar": "https://developers.tray.com.br/#como-integrar"
+    }
+  },
+  {
+    "id": "hotmart",
+    "name": "Hotmart",
+    "description": "API pública da Hotmart para criadores e vendedores de produtos digitais. Expõe dados de vendas, assinaturas, comissões e catálogo de produtos via endpoints REST autenticados, viabilizando automações de pós-venda, conciliação financeira e integrações com plataformas de marketing.",
+    "doc_base_url": "https://developers.hotmart.com/docs/pt-BR",
+    "topics": {
+      "introduction": "https://developers.hotmart.com/docs/pt-BR/"
+    }
+  }
+]
